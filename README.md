@@ -1,20 +1,20 @@
 # Quantitative Studies & Management Science Analytics Pipeline
 
-*Automated model execution timestamp:* **2026-12-23 15:39:30 UTC**
+*Automated model execution timestamp:* **2026-12-24 15:35:42 UTC**
 
 ## 📊 1. Quantitative Portfolio Optimization (Markowitz Model)
 - **Target Assets:** `AAPL, MSFT, GOOGL, AMZN, GLD`
-- **Expected Annual Return:** `25.17%`
-- **Annualized Volatility:** `21.72%`
-- **Sharpe Ratio (Risk-Free Rate 4%):** `0.97`
+- **Expected Annual Return:** `25.56%`
+- **Annualized Volatility:** `21.63%`
+- **Sharpe Ratio (Risk-Free Rate 4%):** `1.00`
 
 ### Optimal Asset Allocation
 ![Portfolio Weights](portfolio_weights.png)
 
 | Ticker | Optimal Weight |
 |--------|----------------|
-| **AAPL** | `73.42%` |
-| **MSFT** | `26.58%` |
+| **AAPL** | `72.48%` |
+| **MSFT** | `27.52%` |
 | **GOOGL** | `0.00%` |
 | **AMZN** | `0.00%` |
 | **GLD** | `0.00%` |
